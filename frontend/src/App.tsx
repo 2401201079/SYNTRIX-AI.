@@ -70,7 +70,7 @@ useEffect(() => {
   setLoading(true);
   setReply("");
 try {
-  const response = await fetch("http://127.0.0.1:8000/api/ask", {
+ const response = await fetch("https://syntrix-ai-cguo.onrender.com/api/ask", {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
