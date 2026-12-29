@@ -29,7 +29,7 @@ useEffect(() => {
 useEffect(() => {
   const loadHistory = async () => {
     try {
-      const response = await fetch("https://syntrix-ai-cguo.onrender.com");
+      const response = await fetch("https://syntrix-ai-cguo.onrender.com/api/history");
       const data = await response.json();
 
       if (data.success) {
